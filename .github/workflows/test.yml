@@ -32,7 +32,7 @@ jobs:
 
       - name: Run validation tests
         run: |
-          ./test-reset-script.sh reset-python.sh
+          ./test-reset-script.sh
 
       - name: Verify bash syntax
         run: |
@@ -82,8 +82,8 @@ jobs:
 
       - name: Install shfmt (shell formatter)
         run: |
-          apt-get update
-          apt-get install -y shellcheck 2>/dev/null || true
+          sudo apt-get update
+          sudo apt-get install -y shellcheck 2>/dev/null || true
           echo "ℹ️  Shellcheck available for linting"
 
       - name: Run shell linting
