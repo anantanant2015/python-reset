@@ -2,10 +2,10 @@ name: Python Reset Script Tests
 
 on:
   push:
-    branches: [ main, develop ]
+    branches: [ main, develop, master ]
     paths: [ 'reset-python.sh', 'test-reset-script.sh', '.github/workflows/test.yml' ]
   pull_request:
-    branches: [ main, develop ]
+    branches: [ main, develop, master ]
   workflow_dispatch:  # Allow manual trigger
 
 jobs:
